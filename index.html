@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WinSmart - Expert game guides, strategies, and tips for Wordle, Sudoku, and Chess. Improve your game with detailed tutorials and expert analysis.">
+  <title>WinSmart - Master Wordle, Sudoku & Chess</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">W</span>
+        WinSmart
+      </a>
+      <div class="nav-links">
+        <a href="#games">Games</a>
+        <a href="#strategies">Strategies</a>
+        <a href="#featured">Articles</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+          Expert Game Strategies
+        </div>
+        <h1>Level Up Your <span>Game</span></h1>
+        <p class="hero-description">
+          Master Wordle, Sudoku, and Chess with expert strategies, detailed guides, and practical tips from seasoned players.
+        </p>
+        <div class="hero-cta">
+          <a href="#games" class="btn btn-primary btn-lg">Explore Guides</a>
+          <a href="#featured" class="btn btn-secondary btn-lg">Latest Articles</a>
+        </div>
+
+        <div class="hero-games">
+          <div class="hero-game">
+            <div class="hero-game-icon wordle">W</div>
+            <span class="hero-game-name">Wordle</span>
+            <span class="hero-game-label">Word Puzzle</span>
+          </div>
+          <div class="hero-game">
+            <div class="hero-game-icon sudoku">S</div>
+            <span class="hero-game-name">Sudoku</span>
+            <span class="hero-game-label">Logic Puzzle</span>
+          </div>
+          <div class="hero-game">
+            <div class="hero-game-icon chess">C</div>
+            <span class="hero-game-name">Chess</span>
+            <span class="hero-game-label">Strategy Game</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Game Cards Section -->
+  <section id="games" class="games-section">
+    <div class="container">
+      <h2 class="section-title">Game Guides</h2>
+      <p class="section-subtitle">Comprehensive strategies tailored for each game</p>
+
+      <div class="game-cards">
+        <!-- Wordle Card -->
+        <div class="game-card wordle">
+          <div class="game-card-header">
+            <div class="game-card-icon">W</div>
+            <div>
+              <h3 class="game-card-title">Wordle Strategies</h3>
+              <p class="game-card-desc">Master the daily word puzzle with proven techniques for better guesses and higher win rates.</p>
+            </div>
+          </div>
+          <div class="game-card-stats">
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">7</span>
+              <span class="game-card-stat-label">Strategies</span>
+            </div>
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">90%</span>
+              <span class="game-card-stat-label">Win Rate Tips</span>
+            </div>
+          </div>
+          <div class="game-card-topics">
+            <span class="topic-tag">Letter Frequency</span>
+            <span class="topic-tag">Starting Words</span>
+            <span class="topic-tag">Elimination</span>
+            <span class="topic-tag">Hard Mode</span>
+          </div>
+          <a href="pages/wordle/wordle-tips.html" class="game-card-link">
+            Explore Wordle
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Sudoku Card -->
+        <div class="game-card sudoku">
+          <div class="game-card-header">
+            <div class="game-card-icon">S</div>
+            <div>
+              <h3 class="game-card-title">Sudoku Techniques</h3>
+              <p class="game-card-desc">Learn to solve puzzles from beginner to advanced level with systematic solving techniques.</p>
+            </div>
+          </div>
+          <div class="game-card-stats">
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">9</span>
+              <span class="game-card-stat-label">Techniques</span>
+            </div>
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">4</span>
+              <span class="game-card-stat-label">Difficulty Levels</span>
+            </div>
+          </div>
+          <div class="game-card-topics">
+            <span class="topic-tag">Naked Singles</span>
+            <span class="topic-tag">Candidates</span>
+            <span class="topic-tag">Box/Line Reduction</span>
+            <span class="topic-tag">X-Wing</span>
+          </div>
+          <a href="pages/sudoku/sudoku-guide.html" class="game-card-link">
+            Explore Sudoku
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Chess Card -->
+        <div class="game-card chess">
+          <div class="game-card-header">
+            <div class="game-card-icon">C</div>
+            <div>
+              <h3 class="game-card-title">Chess Tactics</h3>
+              <p class="game-card-desc">From basic rules to advanced tactics, become a stronger player with structured learning paths.</p>
+            </div>
+          </div>
+          <div class="game-card-stats">
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">12</span>
+              <span class="game-card-stat-label">Tactics</span>
+            </div>
+            <div class="game-card-stat">
+              <span class="game-card-stat-value">5</span>
+              <span class="game-card-stat-label">Opening Repertoires</span>
+            </div>
+          </div>
+          <div class="game-card-topics">
+            <span class="topic-tag">Opening Principles</span>
+            <span class="topic-tag">Tactical Patterns</span>
+            <span class="topic-tag">Endgame Basics</span>
+            <span class="topic-tag">Positional Play</span>
+          </div>
+          <a href="pages/chess/chess-guide.html" class="game-card-link">
+            Explore Chess
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strategies Section -->
+  <section id="strategies" class="strategies-section">
+    <div class="container">
+      <h2 class="section-title">Core Strategies</h2>
+      <p class="section-subtitle">Fundamental techniques that apply across all games</p>
+
+      <div class="strategy-grid">
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/>
+                <path d="M21 21l-4.35-4.35"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Process of Elimination</h3>
+          </div>
+          <p class="strategy-card-desc">The most powerful strategy in any puzzle game. Systematically eliminate possibilities to narrow down the solution space.</p>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 20V10M6 20V14M18 20v-4"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Pattern Recognition</h3>
+          </div>
+          <p class="strategy-card-desc">Train your eye to spot recurring patterns. Experienced players see familiar situations and respond with proven solutions.</p>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"/>
+                <rect x="14" y="3" width="7" height="7"/>
+                <rect x="14" y="14" width="7" height="7"/>
+                <rect x="3" y="14" width="7" height="7"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Systematic Approach</h3>
+          </div>
+          <p class="strategy-card-desc">Don't guess randomly. Follow a structured approach that maximizes information gain from each move or guess.</p>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Think Ahead</h3>
+          </div>
+          <p class="strategy-card-desc">Consider the consequences of each decision. Good players think 2-3 moves ahead, great players think further.</p>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Learn from Experience</h3>
+          </div>
+          <p class="strategy-card-desc">Review your games. Identify mistakes and patterns in your play. Every loss is a lesson waiting to be learned.</p>
+        </div>
+
+        <div class="strategy-card">
+          <div class="strategy-card-header">
+            <div class="strategy-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3 class="strategy-card-title">Practice Deliberately</h3>
+          </div>
+          <p class="strategy-card-desc">Quality over quantity. Focused practice on specific weaknesses is more effective than mindless repetition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Articles Section -->
+  <section id="featured" class="featured-section">
+    <div class="container">
+      <h2 class="section-title">Latest Guides</h2>
+      <p class="section-subtitle">In-depth articles to help you improve</p>
+
+      <div class="article-grid">
+        <article class="article-card wordle">
+          <div class="article-card-image">W</div>
+          <div class="article-card-content">
+            <div class="article-card-meta">
+              <span class="article-card-game">Wordle</span>
+              <span class="article-card-date">May 2026</span>
+            </div>
+            <h3 class="article-card-title">7 Strategies to Guess Harder Words</h3>
+            <p class="article-card-excerpt">Learn the techniques top Wordle players use to improve their win rate from 33% to over 90%.</p>
+            <a href="pages/wordle/wordle-tips.html" class="article-card-link">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card sudoku">
+          <div class="article-card-image">S</div>
+          <div class="article-card-content">
+            <div class="article-card-meta">
+              <span class="article-card-game">Sudoku</span>
+              <span class="article-card-date">May 2026</span>
+            </div>
+            <h3 class="article-card-title">Complete Beginner's Guide to Sudoku</h3>
+            <p class="article-card-excerpt">From basic rules to your first completed puzzle, everything you need to start playing.</p>
+            <a href="pages/sudoku/sudoku-guide.html" class="article-card-link">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card chess">
+          <div class="article-card-image">C</div>
+          <div class="article-card-content">
+            <div class="article-card-meta">
+              <span class="article-card-game">Chess</span>
+              <span class="article-card-date">May 2026</span>
+            </div>
+            <h3 class="article-card-title">Chess Fundamentals for Beginners</h3>
+            <p class="article-card-excerpt">Master the basic rules, understand piece values, and learn the opening principles that matter.</p>
+            <a href="pages/chess/chess-guide.html" class="article-card-link">
+              Read More
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Quick answers to common questions</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long does it take to improve at these games?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Improvement timelines vary by game and individual. For Wordle, most players see significant improvement within 2-3 weeks of applying proper strategies. Sudoku typically shows progress within 1-2 months of deliberate practice. Chess is a lifelong journey, but you can reach intermediate level (1200-1400 Elo) within 6-12 months of focused study.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do I need to play in Hard Mode for Wordle?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Yes, we strongly recommend it. Hard Mode forces you to use confirmed correct letters in subsequent guesses, which builds better strategic habits. While it may seem frustrating initially, it accelerates your learning curve significantly. Most expert Wordle players exclusively use Hard Mode.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What's the best starting word for Wordle?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>SLATE, CRANE, and TRACE are widely considered the best starting words. They contain high-frequency letters (S, L, A, T, E or C, R, A, N, E) with no repeated letters, maximizing your letter coverage. Choose one and stick with it as your default opener.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How do I know when to guess a word with repeated letters in Wordle?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>About 20% of Wordle words have repeated letters. After 3-4 guesses with no duplicate letters found, consider trying words with repeated letters. Also, if you have a yellow letter that might repeat, test it. Words like SPEED, TREAT, and FLEET are good candidates when you suspect a repeat.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What difficulty level should I start with for Sudoku?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Start with Easy puzzles that give you 35+ clues. These allow you to practice basic techniques without frustration. Once you can consistently solve Easy puzzles in under 5 minutes, move to Medium (30-34 clues). Rush to harder difficulties before mastering basics leads to bad habits.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How do I improve at Chess if I'm a complete beginner?
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-content">
+              <p>Focus on three areas: 1) Learn the moves and basic rules thoroughly, 2) Study opening principles (control the center, develop pieces, castle early), 3) Solve puzzles daily to recognize tactical patterns. Avoid memorizing opening lines before understanding principles. Play games and analyze your mistakes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Author Section -->
+  <section class="author-section">
+    <div class="container">
+      <div class="author-card">
+        <div class="author-avatar">M</div>
+        <div class="author-info">
+          <h3 class="author-name">Marcus Chen</h3>
+          <p class="author-bio">Game strategy enthusiast with 15+ years of experience in puzzles and board games. Previously ranked top 100 in online Sudoku competitions and USCF Chess rated 1800.</p>
+          <div class="author-links">
+            <a href="#" class="author-link">Twitter</a>
+            <a href="#" class="author-link">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Ready to Level Up?</h2>
+        <p class="cta-description">Start with our free guides and track your improvement over time.</p>
+        <div class="hero-cta">
+          <a href="#games" class="btn btn-primary btn-lg">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">W</span>
+            WinSmart
+          </a>
+          <p>Expert game guides and strategies for Wordle, Sudoku, and Chess enthusiasts at every level.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Games</h4>
+          <ul class="footer-links">
+            <li><a href="pages/wordle/wordle-tips.html">Wordle Strategies</a></li>
+            <li><a href="pages/sudoku/sudoku-guide.html">Sudoku Techniques</a></li>
+            <li><a href="pages/chess/chess-guide.html">Chess Tactics</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="#strategies">Core Strategies</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#">Glossary</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Legal</h4>
+          <ul class="footer-links">
+            <li><a href="pages/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="pages/terms-of-service.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 WinSmart. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="pages/privacy-policy.html">Privacy</a>
+          <a href="pages/terms-of-service.html">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation toggle
+    document.querySelector('.nav-toggle').addEventListener('click', function() {
+      document.querySelector('.nav-links').classList.toggle('open');
+      this.classList.toggle('active');
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', function() {
+        const item = this.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+
+        // Close all items
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+
+        // Open clicked item if it wasn't open
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+
+        // Update aria-expanded
+        this.setAttribute('aria-expanded', !isOpen);
+      });
+    });
+
+    // Smooth scroll for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
