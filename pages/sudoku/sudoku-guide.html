@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How to solve Sudoku: Step-by-step guide for beginners. Learn the basic techniques to solve any Sudoku puzzle.">
+  <title>How to Solve Sudoku: Step-by-Step Beginner's Guide | WinSmart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../static/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container">
+      <a href="../../index.html" class="logo">WinSmart</a>
+      <div class="nav-links">
+        <a href="../wordle/wordle-tips.html">Wordle</a>
+        <a href="../sudoku/sudoku-guide.html">Sudoku</a>
+        <a href="../chess/chess-guide.html">Chess</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tool-header">
+      <div class="container">
+        <span class="breadcrumb"><a href="../../index.html">Home</a> / Sudoku</span>
+        <div class="tool-title">
+          <h1>How to Solve Sudoku: Step-by-Step Beginner's Guide</h1>
+        </div>
+        <p class="tagline">Master Sudoku from scratch. Learn the essential techniques to solve any puzzle, from easy to hard.</p>
+      </div>
+    </section>
+
+    <section class="content">
+      <div class="container">
+        <div class="main-content">
+          <section class="review-section">
+            <h2>What Is Sudoku?</h2>
+            <p>Sudoku is a logic-based puzzle game played on a 9x9 grid. The grid is divided into nine 3x3 boxes. The goal is simple: fill every row, column, and 3x3 box with the numbers 1-9, using each number exactly once.</p>
+            <p>Unlike crosswords or word games, Sudoku requires no vocabulary or prior knowledge. It's purely logical — making it accessible to anyone who can count to nine.</p>
+            <p><strong>The rules:</strong></p>
+            <ul class="feature-list">
+              <li>Every row must contain numbers 1-9</li>
+              <li>Every column must contain numbers 1-9</li>
+              <li>Every 3x3 box must contain numbers 1-9</li>
+              <li>No number can repeat within a row, column, or box</li>
+            </ul>
+          </section>
+
+          <section class="review-section">
+            <h2>Understanding the Grid</h2>
+            <p>Before learning techniques, understand the grid structure:</p>
+            <ul class="feature-list">
+              <li><strong>Row:</strong> Horizontal line of 9 cells (there are 9 rows)</li>
+              <li><strong>Column:</strong> Vertical line of 9 cells (there are 9 columns)</li>
+              <li><strong>Box (or Block):</strong> A 3x3 grid within the larger puzzle (there are 9 boxes)</li>
+              <li><strong>Cell:</strong> A single square where you place a number</li>
+            </ul>
+            <p>When you see a number in the grid, it means that number is <strong>fixed</strong> — it cannot be changed. Your job is to fill in the empty cells.</p>
+          </section>
+
+          <section class="review-section">
+            <h2>Technique 1: Scanning (The Most Basic)</h2>
+            <p>Scanning is the first technique every Sudoku player learns. The idea is to look at each row, column, and box and find where a specific number can go.</p>
+            <p><strong>How to scan for a number:</strong></p>
+            <ol style="margin-left: 1.5rem; color: var(--text-secondary);">
+              <li>Choose a number (start with 1)</li>
+              <li>Find all instances of that number already on the grid</li>
+              <li>For each occurrence, check the related row, column, and box</li>
+              <li>Identify which of the nine positions for that number are still possible</li>
+              <li>Where only one possibility exists — that's your answer</li>
+            </ol>
+            <p><strong>Example:</strong> If you see three "1"s in a puzzle, check where the fourth "1" can logically go in the remaining boxes.</p>
+          </section>
+
+          <section class="review-section">
+            <h2>Technique 2: Crosshatching</h2>
+            <p>Crosshatching is scanning applied to boxes. Here's how it works:</p>
+            <ol style="margin-left: 1.5rem; color: var(--text-secondary);">
+              <li>Pick a 3x3 box you want to fill</li>
+              <li>Look at the numbers already in that box's rows</li>
+              <li>Cross off positions where those numbers already exist in the target box</li>
+              <li>Repeat for all three rows (or columns) that intersect the box</li>
+              <li>Whatever position remains is where that number goes</li>
+            </ol>
+            <p><strong>Example:</strong> If you're trying to place a "5" in a box, and the numbers 1, 2, 3, 4 appear in two rows that cross through that box — check the third row. If a "5" can only fit in one cell of that third row within the box, you've found your answer.</p>
+          </section>
+
+          <section class="review-section">
+            <h2>Technique 3: Elimination</h2>
+            <p>Elimination is the heart of Sudoku solving. For each empty cell, identify what numbers <strong>could</strong> go there, then eliminate impossible options.</p>
+            <p><strong>Steps:</strong></p>
+            <ol style="margin-left: 1.5rem; color: var(--text-secondary);">
+              <li>Pick an empty cell</li>
+              <li>Check the cell's row — eliminate numbers already present</li>
+              <li>Check the cell's column — eliminate numbers already present</li>
+              <li>Check the cell's box — eliminate numbers already present</li>
+              <li>Whatever number(s) remain are candidates</li>
+            </ol>
+            <p>If only one candidate remains, that's your number. If multiple candidates remain, move on and come back later.</p>
+          </section>
+
+          <section class="review-section">
+            <h2>Technique 4: Pencil Marks</h2>
+            <p>Pencil marks (also called candidates) are small numbers you write in cells to track possible values. This becomes essential for harder puzzles.</p>
+            <p><strong>When to use pencil marks:</strong></p>
+            <ul class="feature-list">
+              <li>When a cell has 3+ possible numbers</li>
+              <li>When you're stuck and need to see all options</li>
+              <li>When working on medium or hard puzzles</li>
+            </ul>
+            <p><strong>How to use pencil marks effectively:</strong></p>
+            <ul class="feature-list">
+              <li>Write all candidates small in the corner of each cell</li>
+              <li>Update marks as you fill in new numbers</li>
+              <li>Look for patterns: if "3" appears only once in a row's pencil marks, that cell must be "3"</li>
+            </ul>
+          </section>
+
+          <section class="review-section">
+            <h2>Technique 5: Subgroup Exclusion</h2>
+            <p>This technique targets numbers that can only fit in certain positions within a box, row, or column.</p>
+            <p><strong>How it works:</strong></p>
+            <p>If the number "7" can only fit in two cells within a specific row, and both of those cells are in the same box — then "7" cannot go anywhere else in that box. You eliminate "7" as a possibility from other cells in the box.</p>
+            <p>This takes practice to recognize, but it's powerful for medium and hard puzzles.</p>
+          </section>
+
+          <section class="review-section">
+            <h2>Practice: Solving Your First Puzzle</h2>
+            <p><strong>Step 1:</strong> Scan the entire grid for obvious numbers. Fill in anything you can find quickly.</p>
+            <p><strong>Step 2:</strong> Cross-hatch each box systematically. Start with the boxes that are most filled (have 5+ numbers) because they have fewer empty cells.</p>
+            <p><strong>Step 3:</strong> Move to boxes with fewer numbers. Use elimination to narrow down candidates.</p>
+            <p><strong>Step 4:</strong> Use pencil marks for cells you're unsure about. Keep track of candidates.</p>
+            <p><strong>Step 5:</strong> Look for patterns. Sometimes filling one cell unlocks multiple others — always re-scan after each placement.</p>
+            <p><strong>Step 6:</strong> If stuck, take a break and return with fresh eyes. Rushing causes mistakes.</p>
+          </section>
+
+          <section class="review-section pros-cons">
+            <h2>Summary: Key Techniques (In Order of Use)</h2>
+            <div class="pros">
+              <h2>✅ Start With These</h2>
+              <ul>
+                <li><strong>Scanning</strong> — Find obvious placements first</li>
+                <li><strong>Crosshatching</strong> — Focus on one box at a time</li>
+                <li><strong>Elimination</strong> — Narrow candidates for each cell</li>
+              </ul>
+            </div>
+            <div class="cons">
+              <h2>🔧 Use When Stuck</h2>
+              <ul>
+                <li><strong>Pencil marks</strong> — Track all candidates</li>
+                <li><strong>Subgroup exclusion</strong> — Advanced elimination</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 WinSmart. All rights reserved.</p>
+      <p class="disclaimer">Affiliate disclosure: Some links on this site are affiliate links.</p>
+      <p><a href="../privacy-policy.html">Privacy Policy</a> | <a href="../terms-of-service.html">Terms of Service</a></p>
+    </div>
+  </footer>
+</body>
+</html>
